@@ -1,0 +1,6 @@
+llm_env/*
+*.env
+test/*
+*pycache*/*
+*cron.sh*
+*env_sett*/*
