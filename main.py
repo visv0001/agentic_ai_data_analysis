@@ -1,12 +1,15 @@
 from langgraph.graph import StateGraph, END
+from langgraph.checkpoint.memory import InMemorySaver
 from langchain_core.messages import HumanMessage, AIMessage, SystemMessage
 from typing import TypedDict, List
-
-# from langchain_anthropic import ChatAnthropic
-# from langchain_tavily import TavilySearch
 from dotenv import load_dotenv
+import sys
+
+
 import re
 from custom_llama import get_local_llm
+from file_save import save_the_operations, simpl_file_save
+from prompts import SYSTEM_PROMPT
 
 load_dotenv()
 from tools import query_data, export_to_pdf
@@ -21,39 +24,18 @@ class AgentState(TypedDict):
 
 def create_langgraph_agent(llm, tools):
     """Create a modern langgrapgh agent with proper ReAct pattern"""
+    tool_descriptions = "\n".join(
+        [f"-{tool.name}:{tool.description}" for tool in tools]
+    )
+    tool_names = ", ".join([tool.name for tool in tools])
 
     def agent_node(state: AgentState) -> AgentState:
         """Agent reasoning with React prompting"""
         print(f"Agent node state: {state}")
-        tool_descriptions = "\n".join(
-            [f"-{tool.name}:{tool.description}" for tool in tools]
+        system_prompt = SYSTEM_PROMPT.format(
+            tool_descriptions=tool_descriptions, tool_names=tool_names
         )
-        system_prompt = f"""You are a helpful research and data analysis assistant. You have access to the following tools:
 
-        {tool_descriptions}
-        IMPORTANT: You are working with an app review dataset that contains the following columns:
-        - SUBJECT: Review subject/title
-        - REVIEW: Review text content  
-        - DEVICE: Device information
-        - COMMENT_DATE: Date of review
-        - OS: Operating system (iOS/Android)
-        - CUSTOMER: Customer/carrier
-        - CATEGORY: Review category (bug, opinion, etc.)
-        - EMOTION: Sentiment (happy, frustrated, neutral)
-        - TOPICS: Review topics
-        - KEY_PHRASES: Extracted key phrases
-        Use the following format EXACTLY:
-
-        Question: the input question you must answer
-        Thought: you should always think about what to do
-        Action: the action to take, should be one of [{', '.join([tool.name for tool in tools])}]
-        Action Input: the input to the action
-        Observation: the result of the action
-        ... (this Thought/Action/Action Input/Observation can repeat N times)
-        Thought: I now know the final answer
-        Final Answer: the final answer to the original input question
-
-        Begin! You must only respond based on the observations you receive. Do not make up data or assume values. Wait for an Observation from    the tool before concluding."""
         messages = state["messages"]
         # Add system prompt if not already present
         if not messages or not isinstance(messages[0], SystemMessage):
@@ -61,6 +43,8 @@ def create_langgraph_agent(llm, tools):
         response = llm.invoke(messages)
 
         print(f"Agent resppnse: {response.content}...")
+        print("am in first loop")
+        sys.exit(-1)
         if "Action:" in response.content and "Final Answer:" not in response.content:
             return {"messages": messages + [response], "next_action": "continue"}
         else:
@@ -72,13 +56,15 @@ def create_langgraph_agent(llm, tools):
         last_message = messages[-1]
         # parse tool usage from the last message
         # This is a simplified version - you'd need a proper parsing
+        print(last_message.content)
+        sys.exit(1)
         try:
             action_line = re.search(r"Action:\s*(.+)", last_message.content)
             action_input_line = re.search(r"Action Input:\s*(.+)", last_message.content)
+
             if action_line and action_input_line:
                 tool_name = action_line.group(1).strip()
                 tool_input = action_input_line.group(1).strip()
-                print(f"Executing the tool {action_line} with input {tool_input}")
 
                 # Find and execute the tool
                 tool_to_use = None
@@ -135,6 +121,7 @@ def create_langgraph_agent(llm, tools):
     workflow.set_entry_point("agent")
 
     # compile the graph
+    # checkpointer = InMemorySaver()
     return workflow.compile()
 
 
@@ -151,9 +138,9 @@ tools = [
 # llm = ChatAnthropic(model="claude-sonnet-4-20250514", streaming=False)
 llm = get_local_llm()
 agent = create_langgraph_agent(llm, tools)
-query = input("What can I help you with research?")
+# query = input("What can I help you with research?")
 query = "First read the dataframe using query_data tool, get the head of data so that you will get idea of the data structure and columns"
-query2 = """Then do the analysis of data using various queries and fins interesting patterns. All the findings should be a report for business or product management to review. So write it to a pdf using export_to_pdf tool . Make sure data is parasable via html = markdown(query) and soup = BeautifulSoup(html, features="html.parser")
+query2 = """Then do the analysis of data using various queries and fins interesting patterns. All the findings should be a report for business or product management to review. So write it to a pdf using export_to_pdf tool .")
 """
 
 initial_state = {
@@ -168,3 +155,6 @@ result = agent.invoke(initial_state, {"recursion_limit": 10})
 print("Agent response:")
 if result["messages"]:
     print(result["messages"][-1].content)
+
+
+simpl_file_save(result["messages"])

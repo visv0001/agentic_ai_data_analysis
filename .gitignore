@@ -4,3 +4,4 @@ test/*
 *pycache*/*
 *cron.sh*
 *env_sett*/*
+data/*
