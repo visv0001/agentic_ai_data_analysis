@@ -18,7 +18,20 @@ def get_data_cached():
     global _df_cache, _df_types, _df_count
     if _df_cache is None:
         path = "data/REVIEW_ANALYZER_FINAL_CSV/part-00000-3366301c-bfd6-41b5-ab0a-b4b3d88018a0-c000.csv"
-        _df_cache = pd.read_csv(path)
+        _df_cache = pd.read_csv(path)[
+            [
+                "SUBJECT",
+                "REVIEW",
+                "DEVICE",
+                "COMMENT_DATE",
+                "OS",
+                "CUSTOMER",
+                "CATEGORY",
+                "EMOTION",
+                "TOPICS",
+                "KEY_PHRASES",
+            ]
+        ]
         _df_types = _df_cache.dtypes
         _df_count = len(_df_cache)
     return _df_cache, _df_types, _df_count
@@ -38,9 +51,9 @@ def query_data(query: str) -> str:
         # Controlled evel environment
         result = eval(query, {"__builtins__": {}}, {"df": df, "pd": pd})
         if isinstance(result, pd.DataFrame):
-            return result.to_csv(index=False)
+            return result.to_csv()
         elif isinstance(result, pd.Series):
-            return result.to_csv(index=False)
+            return result.to_csv()
         else:
             return str(result)
     except Exception as e:

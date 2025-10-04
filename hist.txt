@@ -1,0 +1,1209 @@
+  100  aws s3 mv s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_IMAGE_SCORES_API_OUTPUT/data/EVENT_CREATE_DATE=2025-06-17/part-00024-5a9b0980-7677-43fb-9648-1cf4b434e695.c000.json s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_IMAGE_SCORES_API_OUTPUT_BKP_2025_06_17/data/EVENT_CREATE_DATE=2025-06-17/part-00024-5a9b0980-7677-43fb-9648-1cf4b434e695.c000.json --profile usprod
+  101  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_IMAGE_SCORES_API_OUTPUT/data/EVENT_CREATE_DATE=2025-06-17/ --profile usprod 
+  102  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_IMAGE_SCORES_API_OUTPUT/data/EVENT_CREATE_DATE=2025-06-17/ --profile usprod | wc -l
+  103  aws s3 cp s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/run-kafka-producer-rules-engine-hf.sh . --profile usprod 
+  104  aws s3 cp run-kafka-producer-rules-engine-hf-2.sh s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/run-kafka-producer-rules-engine-hf.sh --profile usprod 
+  105  aws s3 cp run-kafka-producer-rules-engine-hf.sh s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/run-kafka-producer-rules-engine-hf.sh  --profile usprod 
+  106  cd ..
+  107  cd ..
+  108  git add .
+  109  git status
+  110  git commit -m "fixing review comments"
+  111  git add .
+  112  git status
+  113  git commit -m "fixing review comments for table name"
+  114  git push
+  115  git add .
+  116  git status
+  117  git commit -m "fixing review comments"
+  118  git push
+  119  git add .
+  120  git commit -m "fixing release version"
+  121  git push
+  122  cp /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/utils/date_utils.py /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics-trigger/utils/date_utils.py
+  123  cp /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/utils/s3_utils.py /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics-trigger/utils/s3_utils.py
+  124  git add .
+  125  git commit -m "fixing utils file"
+  126  git push
+  127  git add .
+  128  git status
+  129  git commit -m "fixing one scenario"
+  130  git push
+  131  git add .
+  132  git commit status
+  133  git status
+  134  git commit -m "fixing errors"
+  135  git push
+  136  git pull
+  137  git add .
+  138  git commit -m "fixing issues"
+  139  git push
+  140  git switch feature/PCINS-4174-adhl-personalized-recipe-route-trigger-personalized-recipe-generation-to-cpu
+  141  git pull
+  142  git add .
+  143  git status
+  144  git commit -m "reverting cpu tittle in trigger"
+  145  git push
+  146  git branch
+  147  git branch
+  148  git switch  feature/PCINS-4034-adhl-3.4.3.3-interestingness-score-fix-implement-lcid-based-min-max-normalization
+  149  git add .
+  150  git status
+  151  git commit -m "fixing name issue "
+  152  git push
+  153  git branch
+  154  git switch 
+  155  git switch feature/PCINS-4036-adhl-3.4.3.3-interestingness-score-fix-adjust-seasonal-factor-weightage
+  156  git pull
+  157  git branch
+  158  git switch   feature/PCINS-4174-adhl-personalized-recipe-route-trigger-personalized-recipe-generation-to-cpu
+  159  git add .
+  160  git commit -m "fixing get health function"
+  161  git push
+  162  git pull
+  163  git switch feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg
+  164  git pul
+  165  git pull
+  166  git branch
+  167  git fetch -p\n
+  168  git branch -vv\n
+  169  git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d\n
+  170  git branch
+  171  git fetch origin
+  172  git merge origin/develop
+  173  git add .
+  174  git status
+  175  git commit -m "fetching changes from develop"
+  176  git push
+  177  rm /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/esip-pci-analytics-base-agg/bin/sql_a_user_image_custom.py
+  178  rm /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/esip-pci-analytics-base-agg/conf/templates/sql-a-user-image-custom.jconf.template
+  179  rm /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/esip-pci-analytics-base-agg/bin/run-sql-a-user-image-custom.sh
+  180  git add .
+  181  git commit -m "removing not required A_USER_IMAGES_6M table"
+  182  git push 
+  183  git pull
+  184  git add .
+  185  git status
+  186  git commit -m "agg script beautification"
+  187  git push
+  188  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/xda-sip-product-a2-review-analyzer/dl/fs/dout/REVIEW_ANALYZER_FINAL_CSV/data/ --profile mldev
+  189  cd test
+  190  ls -lart
+  191  cd ..
+  192  git pull
+  193  git pull
+  194  git add .
+  195  git status
+  196  git commit -m "function to read "
+  197  git push
+  198  git pull
+  199  git add .
+  200  git status
+  201  git commit -m "reading function"
+  202  git push
+  203  git add .
+  204  git status
+  205  git commit -m "agg scripts to iceberg "
+  206  git push 
+  207  git add .
+  208  git status
+  209  git commit -m "t_tag_by file id fix"
+  210  git pull
+  211  git push
+  212  git add .
+  213  git status
+  214  git commit -m "b_file_info temp"
+  215  git push
+  216  git add .
+  217  git status
+  218  git commit -m "person by file id temp"
+  219  git push
+  220  git add .
+  221  git status
+  222  git commit -m "fixing distance score"
+  223  git push
+  224  git add .
+  225  git status
+  226  git commit -m "fixing seasonal score"
+  227  git push
+  228  git add .
+  229  git status
+  230  git commit -m "interstingess score reformat"
+  231  git push
+  232  git add .
+  233  git status
+  234  git add .
+  235  git status
+  236  git commit -m "final beautification"
+  237  git push
+  238  git pull
+  239  git pull
+  240  git pull
+  241  git branch
+  242  cd test/log_folder
+  243  ls -lart
+  244  rm * .log
+  245  rm *.log
+  246  ls
+  247  mldev_logs b20250624t103929-spark-sql-abe1f097a19108d8-driver > a.log
+  248  cd ..
+  249  cd ..
+  250  git pull
+  251  cd test/log_folder
+  252  mldev_logs b20250624t103929-spark-sql-215c4e97a19fcf5a-driver > ab.log
+  253  CD ..
+  254  cd ..
+  255  cd ..
+  256  git pull
+  257  git add .
+  258  git status
+  259  git commit -m "fixing unit test in scoring"
+  260  git push
+  261  git pull
+  262  git add .
+  263  git status
+  264  git commit -m "fixing unit test issues"
+  265  git push
+  266  cd test/log_folder
+  267  mldev_logs b20250624t130944-spark-sql-6fbd3e97a243da62-driver > ap.log
+  268  mldev_logs b20250624t130944-spark-sql-90390797a26100f9-driver > a.log
+  269  mldev_logs b20250624t130944-spark-sql-90390797a26100f9-driver > a.log
+  270  mldev_logs b20250624t130944-spark-sql-fc1ccb97a26c7c82-driver > abb.log
+  271  mldev_logs b20250624t130944-spark-sql-9033d597a52fba40-driver > new.log
+  272  mldev_logs b20250624t130944-spark-sql-4eb51d97a536cf25-driver > abd.log
+  273  mldev_logs b20250624t130944-spark-sql-dbc4a597a5693683-driver > new2.log
+  274  git add .
+  275  cd ..
+  276  cd ..
+  277  git add .
+  278  git status
+  279  git add .
+  280  git status
+  281  cd test/log_folder
+  282  mldev_logs b20250624t130944-spark-sql-416d3397a586555e-driver > a.log
+  283  mldev_logs b20250624t130944-spark-sql-e7f36d97a595594d-driver > abd.log
+  284  mldev_logs b20250624t130944-spark-sql-acd47097a59587f9-driver new3.log
+  285  cd ..
+  286  cd ..
+  287  git add .
+  288  git status
+  289  mldev_logs b20250624t130944-spark-sql-7c152a97a59eb761-driver > test/log_folder/bb.log
+  290  mldev_logs b20250624t130944-spark-sql-63733897a5a5e28a-driver > test/log_folder/a3.log
+  291  git add .
+  292  git status
+  293  git status
+  294  mldev_logs b20250624t130944-spark-sql-c1de0e97a5b1ba96-driver > test/log_folder/news.log
+  295  git status
+  296  mldev_logs b20250624t130944-spark-sql-c563a597a5b6fa71-driver > test/log_folder/app.log
+  297  mldev_logs b20250624t130944-spark-sql-3cd81197a5bcbe9e-driver > test/log_folder/aaa.log
+  298  mldev_logs b20250624t130944-spark-sql-b4d39e97a5c9efda-driver > abc.log
+  299  git add .
+  300  mldev_logs b20250624t130944-spark-sql-9c436197a5dab65d-driver > test/log_folder/av.log
+  301  git status
+  302  git add .
+  303  git commit -m "inter and agg unit test fixes"
+  304  git push
+  305  mldev_logs b20250624t130944-spark-sql-e80b7697a5e530e9-driver > test/log_folder/new4.log
+  306  aws s3 cp /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/utils/sql_utils.py s3://sip-eks-mcap-use-dev-s3/apps/users/pohk0001/esip-pci-analytics-pohk0001/utils/ --profile mldev 
+  307  git status
+  308  git status
+  309  aws s3 cp esip-pci-analytics/esip-pci-analytics-base-agg/scripts/b_image_scores.py   s3://sip-eks-mcap-use-dev-s3/apps/users/pohk0001/esip-pci-analytics-pohk0001/esip-pci-analytics-base-agg/scripts/ --profile mldev \naws s3 cp esip-pci-analytics/esip-pci-analytics-base-agg/scripts/recipe_tag_score.py s3://sip-eks-mcap-use-dev-s3/apps/users/pohk0001/esip-pci-analytics-pohk0001/esip-pci-analytics-base-agg/scripts/ --profile mldev 
+  310  aws s3 cp esip-pci-analytics/esip-pci-analytics-base-agg/scripts/recipe_tag_score.py s3://sip-eks-mcap-use-dev-s3/apps/users/pohk0001/esip-pci-analytics-pohk0001/esip-pci-analytics-base-agg/scripts/ --profile mldev 
+  311  mldev_logs b20250624t130944-spark-sql-e8a54b97a65800f8-driver > test/log_folder/new5.log
+  312  mldev_logs b20250624t130944-spark-sql-dc7fbd97a676ee2c-driver > test/log_folder/ab.log
+  313  aws s3 cp /Users/visv0001/Documents/xda-hf-wl-k8/test/log_folder/recipe_utils.py s3://sip-eks-mcap-use-dev-s3/apps/users/pohk0001/esip-pci-analytics-pohk0001/utils/ --profile mldev 
+  314  mldev_logs b20250624t130944-spark-sql-b73b7197a68187ab-driver > test/log_folder/news.log
+  315  aws s3 cp /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics/utils/rank_utils.py s3://sip-eks-mcap-use-dev-s3/apps/users/pohk0001/esip-pci-analytics-pohk0001/utils/ --profile mldev 
+  316  mldev_logs b20250624t130944-spark-sql-9d31ed97a68e0653-driver > test/log_folderafg.log
+  317  git add .
+  318  git status
+  319  git commit -m "fixes till b image and b recp"
+  320  git push
+  321  git status
+  322  git add .
+  323  git commit -m "reverting recip"
+  324  git push
+  325  git branch
+  326  git status
+  327  git switch release/xda-hf-wl-k8-v3.2.4
+  328  git pull
+  329  git switch develop
+  330  git pull
+  331  git branch 
+  332  git switch feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg
+  333  git pull
+  334  cd test/log_folder
+  335  rm *.og
+  336  rm *.log
+  337  mldev_logs b20250701t145521-spark-sql-54afc997c6b4029e-driver > prd.log
+  338  prod_us_airflow b20250701t145521-spark-sql-54afc997c6b4029e-driver > prd.log
+  339  mldev_nm
+  340  mldevqa_nm
+  341  kubectl get pods -n mcap-use-qa-core
+  342  kubectl logs nnserver-567fbcc697-s49bj -n mcap-use-qa-core
+  343  kubectl get pods -n mcap-use-qa-core
+  344  kubectl edit deployment nnserver -n mcap-use-qa-core\n
+  345  kubectl get pods -n mcap-use-qa-core
+  346  kubectl logs nnserver-567fbcc697-s49bj -n mcap-use-qa-core
+  347  kubectl logs nnserver-567fbcc697-s49bj -n mcap-use-qa-core | grep fail
+  348  mldev_nm
+  349  /opt/homebrew/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  350  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/ --profile usprod
+  351  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/TROUBLESHOOTING_DB_RANKING_MONITOR/data/ --profile usprod
+  352  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/MODEL_MONITOR_PARAMS_RANKED/data/ --profile usprod
+  353  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_MODEL_PARAMS_MONITOR/data/ --profile usprod
+  354  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/H_ --profile usprod
+  355  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/ --profile usprod
+  356  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/ --profile usprod
+  357  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod
+  358  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod
+  359  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | awk '{print $1, $2}'
+  360  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | awk '{print $1, $2}' | uniq
+  361  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | awk '{count[$1 " " $2]++} END {for (pair in count) print pair, count[pair]}'
+  362  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | awk '{count[$1 " " $2]++} END {for (pair in count) print pair, count[pair]}' | sort
+  363  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | grep 2025-07-17 
+  364  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | grep 2025-07-17 | awk '{print $4}'
+  365  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/EVENT_TYPE=THISWEEK-FLASHBACKS/START_DATE=2025-07-13/ --profile usprod | grep 2025-07-17 | awk '{print $4}' > file_name.txt
+  366  pwd
+  367   aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-att/dl/fs/dout/H_IMAGE_SCORES_OUTPUT_HIST_FN/data/ --profile usprod
+  368  mldev_airflow
+  369  mldev_airflow
+  370  mldev_airflow
+  371  mldev_airflow
+  372  cd test
+  373  ls -lart
+  374  cd test_new
+  375  rm *.log
+  376  cd ..
+  377  cd agentai
+  378  mldev_nm
+  379  kubectl get cronjobs -n  ml-ollama
+  380  kubectl get pods -n ml-ollama
+  381  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  382  kubectl get cronjobs -n  ml-ollama
+  383  kubectl get cronjobs -n  ml-ollama
+  384  kubectl get pods -n ml-ollama
+  385  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  386  kubectl get pods -n ml-ollama
+  387  kubectl get pods -n ml-ollama
+  388  kubectl get pods -n ml-ollama
+  389  kubectl get cronjobs -n  ml-ollama
+  390  kubectl get pods -n ml-ollama
+  391   cd ..
+  392  cd .
+  393  cd ..
+  394  git pull
+  395  git add .
+  396  git status
+  397  git commit -m "fixing lcid normal with proper error catch"
+  398  git push
+  399  git pull
+  400  git add .
+  401  git commit -m "fixing parser empty files"
+  402  git push
+  403  kubectl get cronjobs -n  ml-ollama
+  404  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  405  kubectl get cronjobs -n  ml-ollama
+  406  kubectl get cronjobs -n  ml-ollama
+  407  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  408  kubectl get cronjobs -n  ml-ollama
+  409  kubectl get pods -n ml-ollama
+  410  kubectl get pods -n ml-ollama
+  411  kubectl get pods -n ml-ollama
+  412  kubectl get pods -n ml-ollama
+  413  kubectl get pods -n ml-ollama
+  414  kubectl get pods -n ml-ollama
+  415  kubectl get pods -n ml-ollama
+  416  kubectl get logs ml-ollama-ollama-gpu-cronjobs-auth-5b765f57bf-9txrm  -n  ml-ollama
+  417  kubectl logs -f ml-ollama-ollama-gpu-cronjobs-auth-5b765f57bf-9txrm  -n  ml-ollama
+  418  kubectl get pods -n ml-ollama
+  419  kubectl get pods -n ml-ollama
+  420  cd test/agentai
+  421  python3 llama_self.py
+  422  python3 llama_self.py
+  423  kubectl -n ml-ollama edit cronjob scale-down-monthly-ollama-api
+  424  python3 llama_self.py
+  425  mldev_nm
+  426  cd ..
+  427  cd ..
+  428  git branch
+  429  git switch release/xda-hf-wl-k8-v3.2.4
+  430  git pull
+  431  cd test/agentai
+  432  kubectl get pods -n ml-ollama
+  433  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  434  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  435  kubectl get cronjobs -n  ml-ollama
+  436  kubectl get pods -n ml-ollama
+  437  kubectl get pods -n ml-ollama
+  438  kubectl get pods -n ml-ollama
+  439  python llama_self.py
+  440  python llama_self.py
+  441  python llama_self.py
+  442  /opt/homebrew/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  443  /opt/homebrew/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  444  touch installing_model.sh
+  445  rm installing_model.sh
+  446  /usr/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.1-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.1-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  447  prod_us_airflow
+  448  prod_us_airflow
+  449  prod_us_nm
+  450  kubectl get pods -n ml-ollama
+  451  kubect get ingress -n ml-ollama
+  452  kubectl get ingress -n ml-ollama
+  453  prod_us_airflow
+  454  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_IMAGE_EMBEDDINGS --profile usprod
+  455  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_ --profile usprod
+  456  prod_us_airflow
+  457  prod_us_airflow
+  458  prod_us_airflow
+  459  prod_us_airflow
+  460  prod_us_airflow
+  461  mldev_nm
+  462  kubectel get pods -n llamita
+  463  kubectl get pods -n llamita
+  464  kubectl get pods -n llm
+  465  kubectl edit deployment -n  llm
+  466  kubectl edit deployment llamita -n  llamita
+  467  kubectel get pods -n llamita
+  468  kubectl get pods -n llamita
+  469  kubectl get pods -n llamita
+  470  kubectl get pods -n llamita
+  471  kubectl get pods -n llamita
+  472  kubectl get pods -n llamita
+  473  kubectl get ingress -n llamita
+  474  cd Documents
+  475  git clone https://stash.synchronoss.net/scm/~visv0001/agentic_ai_data_analysis.git
+  476  cd agentic_ai_data_analysis
+  477  ls
+  478  prod_us_nm
+  479  kubectl get pods -n ml-ollama
+  480  kubectl  get pods -n llamita
+  481  kubectl get pods -n ml-ollama
+  482  kubectl get cron jobs -n ml-ollama\n
+  483  kubectl get cronjobs -n  ml-ollama
+  484  cd ..
+  485  cd xda-hf-wl-k8/test/pac_code
+  486  ls -lart
+  487  http://ml-llm-api-gpu.use.eks.mcap.sip.prod.cloud.synchronoss.net/api/chat/
+  488  aws s3 cp appl_info  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info   --profile usprod
+  489  aws s3 cp appl_info  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info   --profile usprod
+  490  prod_us_nm
+  491  kubectl get ingress ml-ollama 
+  492  kubectl get ingress -n  ml-ollama 
+  493  kubectl get pods -n ml-ollama 
+  494  aws s3 cp appl_info  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info   --profile usprod
+  495  ls -alrt
+  496  aws s3 cp appl_info  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info   --profile usprod
+  497  stg_airflow
+  498  stg_airflow
+  499  mldev_airflow
+  500  source /Users/visv0001/.local/share/virtualenvs/codecrafters-http-server-python-3xGW6hhR/bin/activate
+  501  rm llama_self.py
+  502  rm tool2.py
+  503  rm test_local_agent.py
+  504  touch .env
+  505  uv venv llm_env
+  506  source llm_env/bin/activate
+  507  touch requirements.txt
+  508  uv install dotenv langchain_community
+  509  uv pip install dotenv langchain_community
+  510  python custom_llama.py
+  511  uv pip uninstall  langchain_community
+  512  uv pip install langchain-ollama 
+  513  python custom_llama.py
+  514  python custom_llama.py
+  515  uv pip install dotenv langchain_community
+  516  python custom_llama.py
+  517  python custom_llama.py
+  518  python custom_llama.py
+  519  python custom_llama.py
+  520  python custom_llama.py
+  521  touch test_llm.py
+  522  python test_llm.py
+  523  python test_llm.py
+  524  python main.py
+  525  uv pip install langgraph langchain_core pandas langchain reportlab markdown bs4
+  526  python main.py
+  527  ls -lart
+  528  git add .
+  529  git status
+  530  git add .
+  531  git status
+  532  git status
+  533  git add .
+  534  git add .
+  535  git status
+  536  uv pip list
+  537  uv pip freeze
+  538  uv pip freeze >> requirements.txt
+  539  uv pip freeze > requirements.txt
+  540  git add .
+  541  git status
+  542  mkdir env_setting
+  543  mv cron.sh env_setting
+  544  git add .
+  545  git status
+  546  git commit -m "first commit to the stash"
+  547  git push
+  548  mkdir data
+  549  cp -r  /Users/visv0001/Documents/review_analyser_interactive/ai_agent_sample/REVIEW_ANALYZER_FINAL_CSV data/
+  550  rm data/REVIEW_ANALYZER_FINAL_CSV/_SUCCESS
+  551  ls data/REVIEW_ANALYZER_FINAL_CSV/part-00000-3366301c-bfd6-41b5-ab0a-b4b3d88018a0-c000.csv
+  552  touch file_save.py
+  553  python test_llm.py
+  554  kubectl get pods -n ml-ollama
+  555  mldev_nm
+  556  kubectl get pods -n ml-ollama
+  557  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  558  kubectl get cronjobs -n  ml-ollama
+  559  kubectl get pods -n ml-ollama
+  560  kubectl get pods -n ml-ollama
+  561  kubectl get pods -n ml-ollama
+  562  kubectl get pods -n ml-ollama
+  563  kubectl get pods -n ml-ollama
+  564  python test_llm.py
+  565  kubectl get pods -n ml-ollama
+  566  python test_llm.py
+  567  python main.py
+  568  python main.py
+  569  python main.py
+  570  python main.py
+  571  python main.py
+  572  ls /path
+  573  uv pip install ipykernel
+  574  touch test_tools.py
+  575  python test_tools.py
+  576  python test_tools.py
+  577  python test_tools.py
+  578  python test_tools.py
+  579  python test_tools.py
+  580  python test_tools.py
+  581  pwd
+  582  python test_tools.py
+  583  python test_tools.py
+  584  python test_tools.py
+  585  python main.py
+  586  python main.py
+  587  python main.py
+  588  python test_tools.py
+  589  python test_tools.py
+  590  python test_tools.py
+  591  python main.py
+  592  clear
+  593  python main.py
+  594  python main.py
+  595  python main.py
+  596  python main.py
+  597  touch prompts.py
+  598  python main.py
+  599  touch installing_model.sh
+  600  curl -sSL https://ollama.com/install.sh | sh
+  601  brew install ollama\n
+  602  ollama --version
+  603  ollama pull phi-3.5-mini
+  604  brew services start ollama\n
+  605  ollama pull phi-3.5-mini
+  606  ollama pull phi3.5
+  607  ollama run phi-3.5
+  608  ollama list
+  609  ollama run phi3.5:latest
+  610  brew services stop ollama
+  611  cp ~/Downloads/Ollama_Phi3.5_Setup_Guide.md .
+  612  ls -lart
+  613  rm installing_model.sh
+  614  rm checkpoint.json
+  615  rm analysis_report.pdf
+  616  cat test.csv
+  617  rm test.csv
+  618  ls -lart
+  619  git add .
+  620  git status
+  621  git commit -m "changes to the agentic AI"
+  622  git push
+  623  kubectl get pods -n ml-ollama
+  624  python phi_test.py
+  625  python test_tools.py
+  626  python test_tools.py
+  627  clear
+  628  python test_tools.py
+  629  python test_tools.py
+  630  python test_tools.py
+  631  python test_tools.py
+  632  source /Users/visv0001/.local/share/virtualenvs/codecrafters-http-server-python-3xGW6hhR/bin/activate
+  633  mldev_airflow
+  634  kubectl get pods -n ml-ollama
+  635  kubectl exec -n ml-ollama -it ml-ollama-ollama-gpu-cronjobs-86bb59477-mv6hn -- /bin/bash
+  636  pwd
+  637  ls -lart
+  638  touch phi_test.py
+  639  python phi_test.py
+  640  uv pip install requests
+  641  python phi_test.py
+  642  top -l 1 | grep PhysMem\n
+  643  top -l 1 | grep PhysMem\n
+  644  brew services start ollama
+  645  ollama pull phi3.5
+  646  ollama run phi3.5:latest
+  647  ollama run phi3.5:latest &
+  648  ollama lost
+  649  ollama list
+  650  python test_llm.py
+  651  python test_llm.py
+  652  source llm_env/bin/activate
+  653  python test_llm.py
+  654  python test_llm.py
+  655  python main.py
+  656  python main.py
+  657  python main.py
+  658  ollama
+  659  ollama stop
+  660  ollama show
+  661  ollama list
+  662  ollama stop phi3.5:latest
+  663  phi3.5:lates
+  664  ollama pull qwen2:7b\n
+  665  ollama list
+  666  ollama run qwen2:7b
+  667  ollama run qwen2:7b &
+  668  cp phi_test.py qwen_test.py
+  669  python qwen_test.py
+  670  python test_llm.py
+  671  python main.py
+  672  python main.py
+  673  ls -lart | tail -2
+  674  python main.py
+  675  clear
+  676  python main.py
+  677  clear
+  678  python main.py
+  679  ollama pull deepseek-r1:7b\n
+  680  ollama list
+  681  ollama
+  682  ollama ps
+  683  ollama ps
+  684  ollama list
+  685  ollama run deepseek-r1:7b
+  686  ollama run deepseek-r1:7b &
+  687  python test_llm.py
+  688  python main.py
+  689  python main.py > some_text.txt
+  690  python main.py > some_text2.txt
+  691  cd ..
+  692  zip -r agentic_ai_data_analysis
+  693  zip -r agentic_ai_data_analysis.zip agentic_ai_data_analysis
+  694  ls
+  695  cd agentic_ai_data_analysis
+  696  /usr/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.1-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.1-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  697  /usr/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.1-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.1-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  698  touch test_local_agent.py
+  699  touch custom_llama.py
+  700  uv venv llm_venv
+  701  source llm_venv/bin/activate
+  702  python custom_llama.py
+  703  pip install requests
+  704  uv install requests
+  705  uv pip install requests
+  706  python custom_llama.py
+  707  python custom_llama.py
+  708  python custom_llama.py
+  709  kubectl -n ml-ollama edit cronjob scale-down-monthly-ollama-api
+  710  kubectl -n ml-ollama edit cronjob scale-down-monthly-ollama-api
+  711  mldev_nm
+  712  kubectl -n ml-ollama edit cronjob scale-down-monthly-ollama-api
+  713  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  714  kubectl get cronjobs -n  ml-ollama
+  715  kubectl get pods -n ml-ollama
+  716  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  717  kubectl get cronjobs -n  ml-ollama
+  718  kubectl get pods -n ml-ollama
+  719  kubectl get pods -n ml-ollama
+  720  python llama_self.py
+  721  python custom_llama.py
+  722  cd ..
+  723  cd ..
+  724  git pull
+  725  git branch
+  726  git switch   feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg
+  727  git pull
+  728  git branch
+  729  git switch release/xda-hf-wl-k8-v3.2.5
+  730  git pull
+  731  git pull
+  732  git switch feature/PCINS-7229-adhl-3.2.6-att-release-stylization-trip
+  733  git pull
+  734  git add .
+  735  git status
+  736  git commit -m "changing the recipe list"
+  737  git switch develop
+  738  git add .
+  739  git commit -m "changing the recipe list"
+  740  git add .
+  741  git commit -m "changing the recipe list"
+  742  git switch develop
+  743  mkdir test/326
+  744  cp /Users/visv0001/Documents/xda-hf-wl-k8/esip-pci-analytics-trigger/configuration/Recipe_Tags_Scoring.json test/326
+  745  cp esip-pci-analytics/esip-pci-analytics-moment-in-time/bin/*sty* test/326
+  746  ls esip-pci-analytics/esip-pci-analytics-moment-in-time/bin
+  747  cd test/agentai
+  748  python custom_llama.py
+  749  uv pip install langgraph dotenv 
+  750  python main.py
+  751  uv pip install langchain_tavily
+  752  python main.py
+  753  uv pip install pandas reportlab 
+  754  python main.py
+  755  uv pip install markdown
+  756  python main.py
+  757  uv pip install bs4
+  758  python main.py
+  759  python main.py
+  760  kubectl -n ml-ollama edit cronjob scale-down-monthly-ollama-api
+  761  kubectl get cronjobs -n  ml-ollama
+  762  kubectl get pods -n ml-ollama
+  763  kubectl get pods -n ml-ollama
+  764  kubectl -n ml-ollama edit deploy ml-ollama-ollama-gpu-cronjobs
+  765  kubectl -n ml-ollama edit cronjob scale-up-monthly-ollama-api
+  766  kubectl get cronjobs -n  ml-ollama
+  767  kubectl get pods -n ml-ollama
+  768  kubectl get pods -n ml-ollama
+  769  python custom_llama.py
+  770  python main.py
+  771  python main.py
+  772  python main.py
+  773  python main.py
+  774  python main.py
+  775  uv pip install langchain-community langchain-ollama\n
+  776  python custom_llama.py
+  777  python custom_llama.py
+  778  python custom_llama.py
+  779  python custom_llama.py
+  780  python custom_llama.py
+  781  python main.py
+  782  python main.py
+  783  LS -LART
+  784  la -lart
+  785  ls -lart
+  786  cp * ../../../agentic_ai_data_analysis
+  787  cd ..
+  788  cd ..
+  789  git branch
+  790  cd test/326
+  791  ls
+  792  rm run-ranking_stylization.sh
+  793  cp -r ../../esip-pci-analytics/esip-pci-analytics-moment-in-time .
+  794  ls
+  795  cp ../../esip-pci-analytics/configuration/Recipe_List_And_Schedule.json .
+  796  cd ..
+  797  cd ..
+  798  git branch
+  799  git switch feature/PCINS-7229-adhl-3.2.6-att-release-stylization-trip
+  800  git add .
+  801  git status
+  802  git commit -m "stylization changes"
+  803  git push
+  804  git switch develop
+  805  rm -rf test/326/*
+  806  cp esip-pci-analytics-trigger/esip-pci-analytics-base-agg/bin/HAF-Pipeline.py test/326
+  807  cp esip-pci-analytics-trigger/esip-pci-analytics-base-agg/bin/run-ranking_stylization.sh test/326
+  808  cp esip-pci-analytics-trigger/esip-pci-analytics-base-agg/conf/templates/ranking_stylization.jconf.template test/326
+  809  cp esip-pci-analytics-trigger/esip-pci-analytics-base-agg/scripts/ranking_stylization.py test/326
+  810  git branch
+  811  git switch feature/PCINS-7229-adhl-3.2.6-att-release-stylization-trip
+  812  git add .
+  813  git status
+  814  git commit -m "stylization trigger"
+  815  git push
+  816  git add .
+  817  git commit -m "adding missing files"
+  818  git push
+  819  git pull
+  820  git switch feature/PCINS-7230-adhl-3.4.6-adhl-code-changes-removal-of-duplicate-imagebytes-record
+  821  git pull
+  822  git add .
+  823  git status
+  824  git commit -m "remoing un used column"
+  825  git push
+  826  git push
+  827  git branch
+  828  git switch feature/PCINS-7229-adhl-3.2.6-att-release-stylization-trip
+  829  git branch
+  830  mkdir test/pac_code
+  831  cp esip-pci-analytics/esip-pci-analytics-base-agg/bin/run-image_ranking_data_prep.sh test/pac_code
+  832  cp esip-pci-analytics/esip-pci-analytics-base-agg/conf/templates/image_ranking_data_prep.jconf.template test/pac_code/
+  833  cp esip-pci-analytics/esip-pci-analytics-base-agg/scripts/image_ranking_data_prep.py test/pac_code/
+  834  cd test
+  835  zip -r pac_code.zip pac_code
+  836  zip -r pac_code.zip pac_code
+  837  ls -lart
+  838  zip -r pac_code_old.zip pac_code
+  839  cd ..
+  840  git branch
+  841  git switch   feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg
+  842  cd test
+  843  zip -r pac_code_old_1.zip pac_code
+  844  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-ptat0001/dl/fs/dout/A_INT_SCORE_THRESHOLD/data/ --profile mldev
+  845  aws s3 cp  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-ptat0001/dl/fs/dout/A_INT_SCORE_THRESHOLD/data/part-00000-596a1827-c389-41ab-9ced-ad4d7384abb9-c000.snappy.parquet . --profile mldev
+  846  cd ..
+  847  git branch
+  848  git pull
+  849  cd test/pac_code
+  850  ls -lart ~/Downloads | tail -1
+  851  cp ~/Downloads/spark_conf\ \(5\).py .
+  852  aws s3 cp  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info .  --profile usprod
+  853  aws s3 cp appl_info  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info   --profile usprod
+  854  aws s3 cp appl_info  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info   --profile usprod
+  855  aws s3 cp  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/appl_info app_info2  --profile usprod
+  856  prod_us_logs b20250729t115225-spark-sql-ab32039857010753-driver > app.log
+  857  prod_us_logs b20250729t115225-spark-sql-b5968b9857098db1-driver > ap2.log
+  858  prod_us_logs b20250729t115225-spark-sql-c2601b985711aa25-driver > ap3.log
+  859  cd ..
+  860  cd ..
+  861  git branch
+  862  git switch release/xda-hf-wl-k8-v3.4.5
+  863  cd test/agentai
+  864  python new_prod.py
+  865  /Users/visv0001/Documents/xda-hf-wl-k8/test/b_img_scr_analysis/img_env/bin/python
+  866  cd test/agentai
+  867  python new_prod.py
+  868  prod_us_logs b20250729t115225-spark-sql-4ceaf298572cadfa-driver > abc.log
+  869  prod_us_logs b20250729t115225-spark-sql-e887f698572fbc12-driver > app.log
+  870  history 100 > history.sh
+  871  prod_us_logs b20250729t115225-spark-sql-2a011898573c37ed-driver > ap5.log
+  872  \naws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/T_IMAGE_EMBEDDINGS --profile usprod
+  873  cd ..
+  874  cd ..
+  875  git branch
+  876  git switch feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg
+  877  git pull
+  878  git branch
+  879  cp esip-pci-analytics/esip-pci-analytics-base-agg/scripts/image_ranking.py test/pac_code/image_ranking_ice.py
+  880  git switch   release/xda-hf-wl-k8-v3.4.5
+  881  cp esip-pci-analytics/esip-pci-analytics-base-agg/bin/image_ranking.py test/pac_code/image_ranking_old.py  
+  882  cd test/pac_code
+  883  rm *.log
+  884  cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/conf/templates/image-ranking.jconf.template .
+  885  cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/run-image-ranking.sh .
+  886  ls -lart
+  887  mkdir image_ranking
+  888  mv  image_ranking_old.py image_ranking
+  889  mv  image-ranking.jconf.template image_ranking
+  890  mv  run-image-ranking.sh image_ranking
+  891  ls -lart
+  892  zip -r image_ranking.zip image_ranking
+  893  python new_code.py
+  894  python new_code.py
+  895  cd ..
+  896  cd ..
+  897  git switch develop
+  898  git pull
+  899  git pull
+  900  cp esip-pci-analytics-trigger/esip-pci-analytics-base-agg/bin/run-ranking_stylization.sh test/326
+  901  cp esip-pci-analytics-trigger/esip-pci-analytics-base-agg/scripts/ranking_stylization.py test/326
+  902  git switch feature/PCINS-4012-adhl-x.xx-story-overlap-manager-implement-story-similarity-calculation
+  903  git pull
+  904  git branch
+  905  git pull
+  906  git switch  feature/PCINS-7230-adhl-3.4.6-adhl-code-changes-removal-of-duplicate-imagebytes-record
+  907  git pull
+  908  git add .
+  909  git commit -m "replicating imagebytes reomval to trigger"
+  910  git push
+  911  git branch
+  912  git pull
+  913  git switch feature/PCINS-7164-adhl-3.4.7-load-incremental-daily-data-to-iceberg
+  914  /opt/homebrew/bin/python3 /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/printEnvVariablesToFile.py /Users/visv0001/.vscode/extensions/ms-python.python-2025.10.0-darwin-arm64/python_files/deactivate/zsh/envVars.txt
+  915  mldev_airflow
+  916  mldev_airflow
+  917  mldev_airflow
+  918  mldev_airflow
+  919  mldev_airflow
+  920  kubectl get pods -n ml-ollama
+  921  kubectl exec -n ml-ollama -it ml-ollama-ollama-gpu-cronjobs-86bb59477-zf5jf -- /bin/bash\n
+  922  prod_us_airflow
+  923  mldev_airflow
+  924  mldev_airflow
+  925  mldev_airflow
+  926  mldev_airflow
+  927  cd Documents
+  928  ls -lart
+  929  git clone -b feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg xdf-iceberg
+  930  ls -lart
+  931  git clone -b feature/PCINS-4031-adhl-4.0.0-iceberg-implementation-scoring-flow-code-changes-for-iceberg https://stash.synchronoss.net/scm/bda/xda-hf-wl-k8.git xdf-iceberg
+  932  prod_us_nm
+  933  kubectl get pods -n ml-ollama
+  934  kubectl get pods -n ml-translation 
+  935  kubectl get ingress ml-translation \n
+  936  kubectl get ingress ml-translation -n ml-translation \n\n
+  937  kubectl get ingress -n ml-translation\n
+  938  prod_us_airflow
+  939  mldev_nm
+  940  kubectl get pods -n llamita
+  941  kubectl edit deployment -n llamita
+  942  kubectl get pods -n llamita
+  943  kubectl get pods -n llamita
+  944  kubectl get pods --get-all-pods 
+  945  kubectl get pods --all-namespaces\n
+  946  kubectl get pods --all-namespaces | grep Running\n
+  947  kubectl delete pod jupyter-mokr0001  -n mcap-use-jupyter
+  948  kubectl delete pod jupyter-visv0001-5f2  -n mcap-use-jupyter
+  949  kubectl delete pod jupyter-pohk0001  -n mcap-use-jupyter
+  950  kubectl get pods -n llamita
+  951  mldev_nm
+  952  kubectl get pods -n llm
+  953  kubectl get pods -n llm
+  954  kubectl get pods -n llamita
+  955  kubectl edit deployment -n llamita
+  956  kubectl get pods -n llamita
+  957  kubectl delete pod  scale-deployment-down-29197440-zgwpt -n llamita
+  958  kubectl get pods -n llamita
+  959  kubectl delete pod  scale-deployment-down-29197440-zgwpt -n llamita
+  960  kubectl edit deployment -n llamita
+  961  kubectl get pods -n llamita
+  962  kubectl get pods -n llamita
+  963  kubect l get logs -f llamita-768c9dfc77-2mzqc
+  964  kubectl get logs -f llamita-768c9dfc77-2mzqc
+  965  kubectl get logs -f llamita-768c9dfc77-2mzqc -n llamita
+  966  kubectl logs -f llamita-768c9dfc77-2mzqc -n llamita
+  967  kubectl describe llamita-768c9dfc77-2mzqc -n llamita
+  968  kubectl describe pod  llamita-768c9dfc77-2mzqc -n llamita
+  969  kubectl get pods -n llamita
+  970  kubectl get pods -n llamita
+  971  kubectl get pods --all-namespaces | grep Running\n
+  972  kubectl get pods --all-namespaces | grep Running\n
+  973  kubectl get pods --all-namespaces | grep Running\n
+  974  kubectl get pods --all-namespaces | grep Running | grep x\n
+  975  kubectl get pods --all-namespaces | grep Running | grep xdf\n
+  976  kubectl delte pod xdf-5bba92988586259f-driver -n mcap-use-dev-core
+  977  kubectl delete pod xdf-5bba92988586259f-driver -n mcap-use-dev-core
+  978  kubectl delete pod xdf-265cd6988586169f-driver -n mcap-use-dev-core
+  979  kubectl get pods --all-namespaces | grep Running | grep xdf\n
+  980  kubectl delete pod xdf-933fab98858f85cf-driver -n mcap-use-dev-core
+  981  kubectl get pods --all-namespaces | grep Running | grep b2025\n
+  982  kubectl get pods --all-namespaces | grep Running | grep b2025*DRIVER\n
+  983  kubectl get pods --all-namespaces | grep Running | grep b2025*driver
+  984  kubectl get pods --all-namespaces | grep Running | grep b2025
+  985  kubectl get pods --all-namespaces | grep Running | grep b2025
+  986  kubectl get pods --all-namespaces | grep Running | grep b2025
+  987  kubectl get pods --all-namespaces | grep Running | grep b2025
+  988  kubectl get pods --all-namespaces | grep Running 
+  989  kubectl get pods --all-namespaces | grep Running 
+  990  kubectl get pods --all-namespaces | grep Running | grep b2025
+  991  kubectl get pods --all-namespaces | grep Running 
+  992  kubectl delete pod jupyter-mokr0001 -n mcap-use-jupyter    
+  993  kubectl get pods --all-namespaces | grep Running 
+  994  kubectl get pods --all-namespaces | grep Running | grep b2025
+  995  kubectl get pods --all-namespaces | grep Running | grep b2025
+  996  kubectl get pods --all-namespaces | grep Running | grep b2025
+  997  stg_nm
+  998  kubectl get pods -n llamita
+  999  kubectl edit deployment -n llamita
+ 1000  prod_us_airflow
+ 1001  mldev_nm
+ 1002  kubect get pods -n mcap-use-dev-core | grep Running | grep b2025
+ 1003  kubectl get pods -n mcap-use-dev-core | grep Running | grep b2025
+ 1004  mldev_logs b20250804t073832-spark-sql-65fdff987540e5ec-driver > 
+ 1005  kubectl get pods -n mcap-use-dev-core | grep Running | grep b2025
+ 1006  cd test/log_folder
+ 1007  prod_us_logs b20250805t112409-spark-sql-411a7b987b61dbd8-driver > apppq2.log
+ 1008  cd ..
+ 1009  cd .
+ 1010  cd ..
+ 1011  git add .
+ 1012  git status
+ 1013  git commit -m "incremental data loading"
+ 1014  git status
+ 1015  git add .
+ 1016  git commit -m "incremental data loading"
+ 1017  git push
+ 1018  mkdir test/deploy
+ 1019  mv  ~/Downloads/deploy_v1.py test/deploy
+ 1020  mv  ~/Downloads/replacements_gee.txt test/deploy
+ 1021  mkdir test/code_deploy
+ 1022  cd test/code_deploy
+ 1023  pwd
+ 1024  ls ../deploy
+ 1025  cd ..
+ 1026  cd deploy
+ 1027  python deploy_v1.py
+ 1028  python deploy_v1.py
+ 1029  python deploy_v1.py
+ 1030  cd ..
+ 1031  cd ..
+ 1032  git add .
+ 1033  git status
+ 1034  git commit -m "adding run pyspark and template files"
+ 1035  git push
+ 1036  cd test/code_deploy
+ 1037  cd ../deploy
+ 1038  python deploy_v1.py
+ 1039  mv ~/Downloads/baseagg.json
+ 1040  mv ~/Downloads/baseagg.json .
+ 1041  cd ..
+ 1042  git add .
+ 1043  cd ..
+ 1044  git add .
+ 1045  git status
+ 1046  git commit -m "run pyspark"
+ 1047  git push
+ 1048  cd test/deploy
+ 1049  ls
+ 1050  python deploy_v1.py
+ 1051  aws s3 ls s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics- --profile mldev
+ 1052  aws s3 rm --recursive  s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001-iceberg-sample/ --profile mldev
+ 1053  python deploy_v1.py
+ 1054  cd ../..
+ 1055  git add .
+ 1056  git status
+ 1057  git commit -m "adding the spark config"
+ 1058  git push
+ 1059  cd test/deploy
+ 1060  python deploy_v1.py
+ 1061  cd ..
+ 1062  cd ..
+ 1063  git add .
+ 1064  git comit -m "pushing the project setup"
+ 1065  git cmomit -m "pushing the project setup"
+ 1066  git commit -m "pushing the project setup"
+ 1067  git push
+ 1068  cd test/deploy
+ 1069  python deploy_v1.py
+ 1070  cd ../log_folder
+ 1071  mldev_logs b20250807t092835-spark-sql-26b4419883e5c8ce-drive > ab.log
+ 1072  mldev_logs b20250807t092835-spark-sql-26b4419883e5c8ce-driver > ab.log
+ 1073  rm *.log
+ 1074  mldev_logs b20250807t092835-spark-sql-97b65f9883edcbf0-driver > ab.log
+ 1075  mldev_logs b20250807t092835-spark-sql-ce9efe9883f0ebff-driver > adg.log
+ 1076  mldev_logs b20250807t092835-spark-sql-a393df9883f83fcf-driver > abd.log
+ 1077  mldev_logs b20250807t092835-spark-sql-8d24cb98840524e5-driver > apqq.log
+ 1078  mldev_logs as.log
+ 1079  mldev_logs b20250807t092835-spark-sql-5681d698840d7303-driver > as.log
+ 1080  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1081  mldev_logs b20250807t092835-spark-sql-2f5f1a988416191d-driver > aaaa.log
+ 1082  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1083  mldev_logs b20250807t092835-spark-sql-b623009884198cbc-driver > appp.log
+ 1084  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1085  mldev_logs b20250807t092835-spark-sql-2a6aee9884495505-driver > apppq.log
+ 1086  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1087  rm *.log
+ 1088  mldev_logs b20250807t092835-spark-sql-ace4b89884847ea0-driver > ab.log
+ 1089  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1090  mldev_logs b20250807t092835-spark-sql-6460c398849c1a51-driver > ac.log
+ 1091  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1092  rm *.log
+ 1093  mldev_logs b20250807t092835-spark-sql-e7236d9884c77ee0-driver > apa.log
+ 1094  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1095  mldev_logs b20250807t092835-spark-sql-d906979884e6a963-driver > 8_05.log
+ 1096  mldev_logs b20250807t092835-spark-sql-d906979884e6a963-driver > 8_05.log
+ 1097  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1098  mldev_logs b20250807t092835-spark-sql-58f0459884fda2c8-driver > 8_16.log
+ 1099  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1100  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1101  mldev_logs b20250807t092835-spark-sql-1fcf65988506528c-driver > app.log
+ 1102  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1103  mldev_logs b20250807t092835-spark-sql-260cde98850bb1f2-driver > 8_30.log
+ 1104  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/ --profile usprod
+ 1105  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/archive/ --profile usprod
+ 1106  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/ --profile mldev 
+ 1107  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_FILE_INFO_UP/data/ --profile mldev 
+ 1108  aws s3 rm s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_FILE_INFO_UP/data/ --profile mldev 
+ 1109  mldev_logs aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_FILE_INFO_UP/data/ --profile mldev  
+ 1110  mldev_logs b20250807t164239-spark-sql-e260d398856ce5c9-driver > al.log
+ 1111  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1112  mldev_logs b20250807t164239-spark-sql-0dfe629885731300-driver > ppp.log
+ 1113  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1114  mldev_logs b20250807t164239-spark-sql-fa48ef988575fc7d-driver > 10_27.log
+ 1115  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1116  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1117  mldev_logs b20250807t164239-spark-sql-a82e3598857e31e0-driver > ap1.log
+ 1118  mldev_logs xdf-265cd6988586169f-driver > ap.log
+ 1119  mldev_logs b20250807t170713-spark-sql-99eeaf9885bba8aa-driver > ass.log
+ 1120  mldev_logs b20250807t170713-spark-sql-0173f29885bedc1e-driver > al.log
+ 1121  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1122  mldev_logs b20250807t170713-spark-sql-8922849885d12e6c-driver > 1105.log
+ 1123  mldev_logs b20250807t170713-spark-sql-8922849885d12e6c-driver > 1105.log
+ 1124  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1125  mldev_logs b20250807t170713-spark-sql-24efcb9885d5d156-driver  > a.log
+ 1126  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-ptat0001/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1127  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-QA-ECP/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1128  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics- --profile mldev
+ 1129  aws s3 ls s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-qa/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1130  aws s3 cp --recursive s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-qa/dl/fs/dout/B_IMAGE_CLUSTERS/data/ s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1131  aws s3 cp --recursive s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-qa/dl/fs/dout/B_IMAGE_CLUSTERS/data/ s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS_TEMP_DEL/data/ --profile mldev
+ 1132  mldev_logs b20250807t170713-spark-sql-4567129885dc642b-driver  > 1.log
+ 1133  aws s3 ls s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile usprod
+ 1134  aws s3 rm --recursive s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1135  aws s3 cp --recursive s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_IMAGE_CLUSTERS/data/PARTITION_DATE=2025-08-01/ PARTITION_DATE=2025-08-01 --profile usprod
+ 1136  aws s3 cp --recursive PARTITION_DATE=2025-08-01  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1137  mldev_logs b20250807t165522-spark-sql-35dc509885e0e23d-driver  > 2.log
+ 1138  mldev_logs b20250807t170713-spark-sql-85690e9885e18482-driver  > 2.log
+ 1139  aws s3 ls  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS/data/ --profile mldev
+ 1140  aws s3 rm --recursive  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS_TEMP_DEL/data/ --profile mldev
+ 1141  ls PARTITION_DATE=2025-08-01
+ 1142  aws s3 cp --recursive PARTITION_DATE=2025-08-01  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1143  RM *.LOG
+ 1144  rm *.log
+ 1145  mldev_logs b20250807t170713-spark-sql-d5fed298883f28de-driver > 1.log
+ 1146  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_CLUSTERS/data/ --profile usprod
+ 1147  aws s3 cp --recursive  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_CLUSTERS/data/PARTITION_DATE=2025-08-01/ PARTITION_DATE=2025-08-01_tmp --profile usprod
+ 1148  aws s3 cp --recursive PARTITION_DATE=2025-08-01_tmp  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_CLUSTERS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1149  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_LOCATIONS_NEW/data/ --profile usprod
+ 1150  aws s3 ls  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_LOCATIONS_NEW/data/ --profile mldev
+ 1151  aws s3 ls  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_LOCATIONS_CHECKSUMS_TEMP_DEL/data/ --profile mldev
+ 1152  aws s3 rm  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_LOCATIONS_CHECKSUMS_TEMP_DEL/data/ --profile mldev
+ 1153  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_LOCATIONS_CHECKSUMS_TEMP_DEL/data/ --profile usprod
+ 1154  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_LOCATIONS_CHECKSUMS/data/ --profile usprod
+ 1155  aws s3 cp --recursive  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_LOCATIONS_CHECKSUMS/data/PARTITION_DATE=2025-08-01/ PARTITION_DATE=2025-08-01_tmp_2 --profile usprod
+ 1156  aws s3 cp --recursive PARTITION_DATE=2025-08-01_tmp_2  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_LOCATIONS_CHECKSUMS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1157  aws s3 ls  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_TRIPS_NEW/data/ --profile mldev
+ 1158  aws s3 rm  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_TRIPS_NEW/data/ --profile mldev
+ 1159  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_TRIPS_NEW/data/ --profile usprod
+ 1160  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_TRIPS/data/ --profile usprod
+ 1161  aws s3 cp --recursive  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_TRIPS/data/PARTITION_DATE=2025-08-01/ PARTITION_DATE=2025-08-01_tmp_3 --profile usprod
+ 1162  aws s3 cp --recursive PARTITION_DATE=2025-08-01_tmp_3  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_TRIPS_NEW/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1163  aws s3 ls  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_PERSON_TAGS_TEMP_DEL/data/ --profile mldev
+ 1164  mldev_logs b20250807t170713-spark-sql-733344988856d298-driver > 3.log
+ 1165  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1166  mldev_logs b20250807t170713-spark-sql-e1719598887050ea-driver > acc.log
+ 1167  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1168  mldev_logs opt/airflow/dags/s3/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin 
+ 1169  mldev_logs b20250807t170713-spark-sql-6752559888795b00-driver > 4.log
+ 1170  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1171  mldev_logs b20250807t170713-spark-sql-77ab6898887dcc52-driver > 6.log
+ 1172  aws s3 cp --recursive PARTITION_DATE=2025-08-01_tmp  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_CLUSTERS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev\naws s3 cp --recursive PARTITION_DATE=2025-08-01_tmp_2  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_LOCATIONS_CHECKSUMS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev\naws s3 cp --recursive PARTITION_DATE=2025-08-01_tmp_3  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_TRIPS_NEW/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1173  aws s3 cp --recursive PARTITION_DATE=2025-08-01  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1174  mldev_logs b20250807t170713-spark-sql-193b1498888f138a-driver > app.log
+ 1175  mldev_logs b20250808t074351-spark-sql-ece7a39888b4df0c-driver > app.log
+ 1176  aws s3 cp --recursive PARTITION_DATE=2025-08-01  s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_IMAGE_CLUSTERS_TEMP_DEL/data/PARTITION_DATE=2025-08-01/ --profile mldev
+ 1177  aws s3 cp ../../esip-pci-analytics/esip-pci-analytics-base-agg/bin/create_metadata.py s3://sip-eks-mcap-use-dev-s3/apps/users/visv0001/esip-pci-analytics-visv0001/esip-pci-analytics-base-agg/bin/ --profile mldev 
+ 1178  mldev_logs b20250808t074351-spark-sql-2021899888c1fce7-driver > 7.log
+ 1179  mldev_logs b20250808t074351-spark-sql-b2cc5f9888c74013-driver > 10.log
+ 1180  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_TRIPS_HIST/data/ --profile usprod
+ 1181  aws s3 cp --recursive  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_TRIPS_HIST/data/PARTITION_DATE=2025-07-01/ PARTITION_DATE=2025-07-01/ --profile usprod
+ 1182  aws s3 cp --recursive PARTITION_DATE=2025-07-01/ s3://sip-eks-mcap-use-dev-s3/var/sip/esip-pci-analytics-visv0001/dl/fs/dout/B_TRIPS_HIST_TEMP_DEL/data/PARTITION_DATE=2025-07-01/ --profile mldev
+ 1183  cd ..
+ 1184  cd ..
+ 1185  git add .
+ 1186  git status
+ 1187  git commit -m "final push after unit testing"
+ 1188  git push
+ 1189  aws s3 ls  s3://sip-eks-mcap-use-prd-s3/var/sip/esip-pci-analytics-capsyl/dl/fs/dout/B_RECIPE_SCORES/data/ --profile usprod
+ 1190  git branch
+ 1191  cd test
+ 1192  mkdir futture_work
+ 1193  cd futture_work
+ 1194  touch new_plan.txt
+ 1195  cd test/pac_code
+ 1196  rm -rf *
+ 1197  touch process_delete_events_iceberg2.py
+ 1198  aws s3 cp process_delete_events_iceberg2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1199  ls
+ 1200  ls -lart
+ 1201  aws s3 cp process_delete_events_iceberg2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1202  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1203  mldev_logs b20250804t073832-spark-sql-a766e298752e2e95-driver > app.log
+ 1204  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1205  mldev_logs b20250804t073832-spark-sql-7aadbe987534865d-driver > abde.log
+ 1206  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1207  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1208  mldev_logs b20250804t073832-spark-sql-65fdff987540e5ec-driver > adb.log
+ 1209  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1210  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1211  mldev_logs b20250804t073832-spark-sql-56c38698754e99fd-driver > apq.log
+ 1212  aws s3 cp process_delete_events_iceberg_2.py s3://sip-eks-mcap-use-dev-s3/apps/users/test0001/esip-pci-analytics-test0001/esip-pci-analytics-delete-events/scripts/ --profile mldev
+ 1213  mldev_logs b20250804t073832-spark-sql-56c38698754e99fd-driver > appp.log
+ 1214  mldev_logs b20250804t073832-spark-sql-c44fee98755b3cc7-driver  > apppq.log
+ 1215  cd ..
+ 1216  cd ,,
+ 1217  cd ..
+ 1218  git branch
+ 1219  git switch release/xda-hf-wl-k8-v3.2.5 
+ 1220  cd test/log_folder
+ 1221  ls 
+ 1222  rm *.log
+ 1223  prod_us_logs b20250805t112409-spark-sql-a5e12d987abcf9d2-driver\n  > ap.log
+ 1224  prod_us_logs b20250805t112409-spark-sql-a5e12d987abcf9d2-driver> ap.log
+ 1225  prod_us_logs b20250805t112409-spark-sql-fb8349987a2f7b91-driver > log1.log
+ 1226  aws s3 cp  s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/dynamic_title_notification.py  . --profile usprod
+ 1227  aws s3 cp dynamic_title_notification.py s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/dynamic_title_notification.py   --profile usprod
+ 1228  aws s3 cp dynamic_title_notification.py s3://sip-eks-mcap-use-prd-s3/apps/esip-pci-analytics-capsyl/esip-pci-analytics-base-agg/bin/dynamic_title_notification.py   --profile usprod
+ 1229  prod_us_logs b20250805t112409-spark-sql-411a7b987b61dbd8-driver > apppq.log
+ 1230  cd ..
+ 1231  cd ..
+ 1232  git branch
+ 1233  source llm_env/bin/activate
+ 1234  python test_llm.py
+ 1235  python test_llm.py
+ 1236  touch new_python.py
+ 1237  python new_python.py
+ 1238  python test.py
+ 1239  python test.py
+ 1240  python test.py
+ 1241  python test.py
+ 1242  python test.py
+ 1243  source /Users/visv0001/Documents/xda-hf-wl-k8/test/b_img_scr_analysis/img_env/bin/activate
+ 1244  mldev_airflow
+ 1245  mldev_nm
+ 1246  mldev_airflow
+ 1247  python test_llm.py
+ 1248  source llm_env/bin/activate
+ 1249  python test_llm.py
+ 1250  python test_llm.py
+ 1251  python test_llm.py
+ 1252  mldev_airflow
+ 1253  mldev_airflow
+ 1254  python test_llm.py
+ 1255  python openai_hugface.py
+ 1256  pip install openai
+ 1257  uv pip install openai
+ 1258  python openai_hugface.py
+ 1259  which python3
+ 1260  /Users/visv0001/Documents/agentic_ai_data_analysis/llm_env/bin/python3 -m pip install --upgrade certifi
+ 1261  python3 -m ensurepip --upgrade\n
+ 1262  python3 -m pip install --upgrade pip setuptools wheel\n
+ 1263  python3 -m pip install --upgrade certifi\n
+ 1264  python openai_hugface.py
+ 1265  python openai_hugface.py
+ 1266  python3 -m certifi
+ 1267  export SSL_CERT_FILE=$(python3 -m certifi)\npython openai_hugface.py
+ 1268  export SSL_CERT_FILE=/opt/homebrew/etc/openssl@3/cert.pem\npython openai_hugface.py\n
+ 1269  export SSL_CERT_FILE=$(python3 -m certifi)
+ 1270  python openai_hugface.py\n
+ 1271  deactivate
+ 1272  rm -rf llm_env
+ 1273  python3 -m venv llm_env
+ 1274  source llm_env/bin/activate
+ 1275  pip install --upgrade pip setuptools wheel certifi openai httpx
+ 1276  touch google.py
+ 1277  python google.py
+ 1278  echo $SSL_CERT_FILE\n
+ 1279  python3 -m certifi
+ 1280  rm -rf llm_env\npython3.13 -m venv llm_env\nsource llm_env/bin/activate\npip install --upgrade pip setuptools wheel certifi openai httpx\n
+ 1281  python3 -m certifi
+ 1282  echo $SSL_CERT_FILE\n
+ 1283  export SSL_CERT_FILE=$(python3 -m certifi)
+ 1284  python3 google.py
+ 1285  pip install openai
+ 1286  python3 openai_hugface.py
+ 1287  pip install dotenv
+ 1288  python3 openai_hugface.py
+ 1289  python3 google.py
+ 1290  python3 openai_hugface.py
+ 1291  python3 google.py
+ 1292  python3 openai_hugface.py
+ 1293  python3 google.py
+ 1294  python3 openai_hugface.py
+ 1295  python3 openai_hugface.py
+ 1296  python3 openai_hugface.py
+ 1297  rm -rf llm_env
+ 1298  python3 -m venv llm_env
+ 1299  source llm_env/bin/activate
+ 1300  source llm_env/bin/activate
+ 1301  pip install --upgrade pip setuptools wheel
+ 1302  pip install certifi openai httpx python-dotenv\n
+ 1303  python google.py
+ 1304  python openai_hugface.py
+ 1305  touch request_hugging_face.py
+ 1306  source deactive
+ 1307  source deactivitate
+ 1308  history 100 ? hist.txt

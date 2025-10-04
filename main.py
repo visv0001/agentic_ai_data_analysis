@@ -7,7 +7,7 @@ import sys
 
 
 import re
-from custom_llama import get_local_llm
+from custom_llm import get_local_llm
 from file_save import save_the_operations, simpl_file_save
 from prompts import SYSTEM_PROMPT
 
@@ -43,8 +43,6 @@ def create_langgraph_agent(llm, tools):
         response = llm.invoke(messages)
 
         print(f"Agent resppnse: {response.content}...")
-        print("am in first loop")
-        sys.exit(-1)
         if "Action:" in response.content and "Final Answer:" not in response.content:
             return {"messages": messages + [response], "next_action": "continue"}
         else:
@@ -56,8 +54,6 @@ def create_langgraph_agent(llm, tools):
         last_message = messages[-1]
         # parse tool usage from the last message
         # This is a simplified version - you'd need a proper parsing
-        print(last_message.content)
-        sys.exit(1)
         try:
             action_line = re.search(r"Action:\s*(.+)", last_message.content)
             action_input_line = re.search(r"Action Input:\s*(.+)", last_message.content)
@@ -65,6 +61,7 @@ def create_langgraph_agent(llm, tools):
             if action_line and action_input_line:
                 tool_name = action_line.group(1).strip()
                 tool_input = action_input_line.group(1).strip()
+                print(f"{tool_name=},{tool_input=}")
 
                 # Find and execute the tool
                 tool_to_use = None
